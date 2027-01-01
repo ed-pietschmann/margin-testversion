@@ -1,6 +1,6 @@
 # Sicherheitslücken melden
 
-Bitte melde Sicherheitslücken nicht als öffentliches Issue, sondern vertraulich über GitHub: [Lücke melden](https://github.com/ed-pietschmann/margin-testversion/security/advisories/new).
+Bitte melde Sicherheitslücken nicht als öffentliches Issue, sondern vertraulich über GitHub: [Lücke melden](https://github.com/ed-pietschmann/margin/security/advisories/new).
 
 Hilfreich sind die Margin-Version, die macOS-Version und die Schritte, mit denen sich das Problem zeigt.
 

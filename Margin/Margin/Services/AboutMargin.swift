@@ -2,7 +2,7 @@ import AppKit
 
 /// Version, source code and licence texts, for the settings.
 enum AboutMargin {
-    static let sourceURL = URL(string: "https://github.com/ed-pietschmann/margin-testversion")!
+    static let sourceURL = URL(string: "https://github.com/ed-pietschmann/margin")!
 
     static var version: String {
         Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""
