@@ -1,10 +1,7 @@
 Lizenzen der Open-Source-Bausteine in Margin
 
 Margin nutzt Arbeit anderer. Diese Datei nennt alle mitgelieferten Bausteine und ihre Lizenzen.
-Margins eigener Code: Copyright (c) 2026-2027 Pilcr, alle Rechte vorbehalten. Die App darf
-kostenlos benutzt werden, der Quellcode darf nur angesehen und geprüft werden. Genaues steht in
-https://github.com/ed-pietschmann/margin-testversion/blob/main/LICENSE.
-Für die folgenden Bausteine gelten stattdessen ihre eigenen Lizenzen.
+Margin ist kein Produkt des Tor-Projekts.
 
 ==============================================================================
 Search von Office Commun (Bild-in-Bild, angepasst in Services/PageTools.swift)

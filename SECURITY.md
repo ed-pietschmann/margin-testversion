@@ -11,9 +11,3 @@ Besonders wichtig sind uns Fehler, durch die
 - eine Website aus der Seite heraus auf Margin oder den Mac zugreifen kann.
 
 Sicherheitsupdates gibt es nur für die neueste Version.
-
-## Stand der Prüfung
-
-Margin wurde bisher nicht von unabhängiger Seite geprüft und hat keine automatischen Tests. Die App läuft in der App-Sandbox von macOS, ist aber noch nicht mit einer Apple-Entwickler-ID signiert oder notarisiert.
-
-Margin aktualisiert sich nicht selbst. Neue Versionen erscheinen unter [Releases](https://github.com/ed-pietschmann/margin-testversion/releases).

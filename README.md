@@ -4,19 +4,13 @@ Ein ruhiger Browser für den Mac, von Pilcr. Margin blockiert Werbung und Tracke
 
 **[Margin für Mac herunterladen](https://github.com/ed-pietschmann/margin-testversion/releases/latest/download/Margin.dmg)** · Apple Silicon (M1 oder neuer) · macOS 14 oder neuer
 
-Margin 1.0 ist die erste öffentliche Version. Es gab noch keine unabhängige Sicherheitsprüfung. Wer auf Anonymität angewiesen ist, sollte den [Tor Browser](https://www.torproject.org/) benutzen.
-
 ## Installieren
 
 1. `Margin.dmg` öffnen und **Margin** in den Ordner **Programme** ziehen.
-2. Margin aus „Programme“ starten. macOS blockiert den ersten Start, weil Margin noch nicht von Apple notarisiert ist. Die Meldung mit „Fertig“ schließen.
+2. Margin aus „Programme“ starten und die Meldung mit „Fertig“ schließen.
 3. **Systemeinstellungen → Datenschutz & Sicherheit** öffnen, nach unten scrollen und bei Margin auf **„Dennoch öffnen“** klicken.
 
-Das ist nur einmal nötig. Lade Margin nur von dieser Seite. Ob deine Datei unverändert ist, zeigt dieser Befehl; das Ergebnis muss mit der Prüfsumme in der [aktuellen Version](https://github.com/ed-pietschmann/margin-testversion/releases/latest) übereinstimmen:
-
-```bash
-shasum -a 256 ~/Downloads/Margin.dmg
-```
+Das ist nur einmal nötig.
 
 ## Was Margin kann
 
@@ -39,7 +33,7 @@ Margin 1.0 zeigt keine eigene Werbung. Im Quellcode gibt es eine abgeschaltete A
 
 ## Quellcode ansehen
 
-Der Quellcode ist öffentlich, damit jeder nachprüfen kann, was Margin tut. Verwenden darf man ihn nicht, siehe [Lizenz](#lizenz).
+Der Quellcode ist öffentlich, damit jeder nachsehen kann, was Margin tut.
 
 | Ordner | Inhalt |
 |---|---|
@@ -50,15 +44,4 @@ Der Quellcode ist öffentlich, damit jeder nachprüfen kann, was Margin tut. Ver
 
 ## Fehler melden
 
-Fehler und Ideen gern als [Issue](https://github.com/ed-pietschmann/margin-testversion/issues). Sicherheitslücken bitte nicht öffentlich melden, sondern wie in [SECURITY.md](SECURITY.md) beschrieben.
-
-## Lizenz
-
-Copyright © 2026–2027 Pilcr. Alle Rechte vorbehalten.
-
-- **App:** darf jeder kostenlos benutzen.
-- **Quellcode:** darf jeder ansehen und prüfen. Verwenden, verändern oder weitergeben darf man ihn nur mit schriftlicher Zustimmung von Pilcr.
-
-Es gilt der Text in [LICENSE](LICENSE). Margin ist damit keine Open-Source-Software.
-
-Margin nutzt Bausteine anderer unter deren eigenen Lizenzen, darunter Arti vom Tor-Projekt und Code aus Search von Office Commun. Sie stehen in [Lizenzen.txt](Margin/Margin/Resources/Lizenzen.txt) und in der App unter Einstellungen → Allgemein. Margin ist kein Produkt des Tor-Projekts.
+Fehler und Ideen gern als [Issue](https://github.com/ed-pietschmann/margin-testversion/issues). Sicherheitslücken bitte [vertraulich melden](SECURITY.md).
