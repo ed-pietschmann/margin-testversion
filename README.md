@@ -2,7 +2,7 @@
 
 Der ruhige Browser für den Mac, von **[Pilcr](https://pilcr.com)**. Margin blockiert Werbung und Tracker von selbst, öffnet auf Wunsch Tor-Tabs und braucht kein Konto.
 
-**[Margin für Mac herunterladen](https://github.com/ed-pietschmann/margin/releases/latest/download/Margin.dmg)** · Mac mit Apple Silicon (M1 oder neuer) · macOS 14 oder neuer
+**[Margin für Mac herunterladen](https://github.com/ed-pietschmann/margin/releases/latest/download/Margin.dmg)** · Mac mit Intel oder Apple Silicon · macOS 14 oder neuer
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="Bilder/margin-amber-dunkel.webp">
