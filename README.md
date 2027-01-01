@@ -11,7 +11,7 @@ Der ruhige Browser für den Mac, von **[Pilcr](https://pilcr.com)**. Margin bloc
 
 ## Von Pilcr
 
-Margin ist das erste Produkt von [Pilcr](https://pilcr.com). Pilcr entwickelt Software, die Menschen an den Werbeeinnahmen beteiligt, die ihre Aufmerksamkeit erzeugt: Die Hälfte soll an die Person gehen, die eine Anzeige sieht. Entwickelt wird in Deutschland, Anbieter ist die Pilcr LLC in den USA.
+Margin ist neben dem SDK Imprint eines der ersten beiden Produkte von [Pilcr](https://pilcr.com). Pilcr entwickelt Software, die Menschen an den Werbeeinnahmen beteiligt, die ihre Aufmerksamkeit erzeugt: Die Hälfte soll an die Person gehen, die eine Anzeige sieht. Entwickelt wird in Deutschland, Anbieter ist die Pilcr LLC in den USA.
 
 In Margin 1.0 ist diese Beteiligung noch nicht enthalten. Die erste Version zeigt keine eigene Werbung und ist einfach ein Browser. Wie es weitergeht, steht auf [pilcr.com](https://pilcr.com).
 
