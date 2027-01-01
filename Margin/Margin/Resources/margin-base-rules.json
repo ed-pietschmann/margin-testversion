@@ -1,0 +1,853 @@
+[
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?doubleclick\\.net[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?googlesyndication\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?googleadservices\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?adservice\\.google\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?amazon-adsystem\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?adnxs\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?criteo\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?criteo\\.net[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?taboola\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?outbrain\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?pubmatic\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?rubiconproject\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?openx\\.net[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?casalemedia\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?indexww\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?adsrvr\\.org[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?smartadserver\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?adform\\.net[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?teads\\.tv[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?sharethrough\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?media\\.net[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?3lift\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?bidswitch\\.net[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?yieldmo\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?adition\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?yieldlab\\.net[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?mgid\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?revcontent\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?zergnet\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?lijit\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?smaato\\.net[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?moatads\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?adsafeprotected\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?doubleverify\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?serving-sys\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?flashtalking\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?adroll\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?advertising\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?yahoo-ads\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?33across\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?gumgum\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?google-analytics\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?googletagmanager\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?analytics\\.google\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?scorecardresearch\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?quantserve\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?hotjar\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?hotjar\\.io[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?mixpanel\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?segment\\.io[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?cdn\\.segment\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?chartbeat\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?chartbeat\\.net[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?clarity\\.ms[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?bat\\.bing\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?connect\\.facebook\\.net[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?analytics\\.tiktok\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?px\\.ads\\.linkedin\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?snap\\.licdn\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?static\\.ads-twitter\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?ct\\.pinterest\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?demdex\\.net[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?omtrdc\\.net[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?everesttech\\.net[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?krxd\\.net[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?bluekai\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?rlcdn\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?crwdcntrl\\.net[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?permutive\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?id5-sync\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?ioam\\.de[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?xiti\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?nr-data\\.net[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?fullstory\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?mouseflow\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?crazyegg\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?heapanalytics\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?api\\.amplitude\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?cdn\\.amplitude\\.com[/:?=&]",
+   "load-type": [
+    "third-party"
+   ]
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?popads\\.net[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?popcash\\.net[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?propellerads\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?onclickads\\.net[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?adsterra\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?clickadu\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?hilltopads\\.net[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?exoclick\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?juicyads\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?trafficjunky\\.net[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?popmyads\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": "^[^:]+://+([^/]+\\.)?a-ads\\.com[/:?=&]"
+  },
+  "action": {
+   "type": "block"
+  }
+ },
+ {
+  "trigger": {
+   "url-filter": ".*"
+  },
+  "action": {
+   "type": "css-display-none",
+   "selector": "ins.adsbygoogle, .adsbygoogle, [id^=\"div-gpt-ad\"], [id^=\"google_ads_iframe\"], iframe[src*=\"doubleclick.net\"], iframe[src*=\"googlesyndication.com\"], amp-ad, #taboola-below-article-thumbnails, .trc_related_container, .OUTBRAIN, .ob-widget, .mgbox, [data-google-query-id]"
+  }
+ }
+]

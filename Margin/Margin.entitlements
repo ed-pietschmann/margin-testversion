@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Picture in picture: WebKit hands the floating video to the system's PIPAgent. The
+	     sandbox blocks that service unless named here; without it a video only claims to float.
+	     The other sandbox rights come from the build settings (ENABLE_APP_SANDBOX and friends). -->
+	<key>com.apple.security.temporary-exception.mach-lookup.global-name</key>
+	<array>
+		<string>com.apple.PIPAgent</string>
+	</array>
+</dict>
+</plist>
