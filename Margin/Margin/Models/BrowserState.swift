@@ -598,8 +598,13 @@ final class BrowserState {
 
     /// ⌥⌘S: splits the selected tab with a new empty tab, or ends the split.
     func toggleSplitView() {
-        if splitPair != nil {
+        if let pair = splitPair {
             splitTabIDs = nil
+            // A pane that was never used would only stay behind as an empty tab.
+            if pair.right.isBlank, !pair.left.isBlank {
+                select(pair.left)
+                close(pair.right)
+            }
             return
         }
         guard let current = selectedTab, let other = newTab(kind: current.kind, opener: current) else { return }

@@ -9,6 +9,7 @@ struct TabRowView: View {
     var indent: CGFloat = 0
 
     private var isSelected: Bool { tab.id == state.selectedTabID }
+    private var isInSplit: Bool { state.isInSplit(tab) }
     private func onSelect() { state.select(tab) }
     private func onClose() { state.close(tab) }
 
@@ -31,14 +32,14 @@ struct TabRowView: View {
 
             Spacer(minLength: 4)
 
-            if state.isInSplit(tab) && !isHovering {
+            if isInSplit && !isHovering {
                 Image(systemName: "rectangle.split.2x1")
                     .font(.system(size: 10, weight: .medium))
                     .foregroundStyle(Theme.tertiaryLabel)
                     .help(String(localized: "In geteilter Ansicht"))
             }
 
-            // Fixed slots: the row never shifts when the close button appears.
+            // The slot only grows to the left, so icon and title never shift on hover.
             ZStack(alignment: .trailing) {
                 if tab.kind.isTor && !isHovering {
                     TorTag()
@@ -59,6 +60,8 @@ struct TabRowView: View {
                         .help(String(localized: "Schlafen legen: gibt Speicher frei, die Seite wacht beim Anklicken wieder auf"))
                         .accessibilityLabel(String(localized: "Tab schlafen legen"))
                     }
+                    // Next to the close button, so it stays put when the sleep button goes away.
+                    if isInSplit || !isSelected { splitButton }
                     Button(action: onClose) {
                         Image(systemName: "xmark")
                             .font(.system(size: 9, weight: .bold))
@@ -72,7 +75,7 @@ struct TabRowView: View {
                 }
             }
             // Incognito's label is wider than Tor's; its slot grows so the tag never clips.
-            .frame(width: tab.kind.isIncognito ? 70 : 44, alignment: .trailing)
+            .frame(width: tab.kind.isIncognito ? 70 : isHovering ? 64 : 44, alignment: .trailing)
         }
         .padding(.leading, 8 + indent)
         .padding(.trailing, 4)
@@ -111,6 +114,27 @@ struct TabRowView: View {
         }
         .accessibilityElement(children: .combine)
         .accessibilityAddTraits(isSelected ? [.isButton, .isSelected] : .isButton)
+    }
+
+    /// Shows this tab beside the open one, or ends the split it is part of.
+    private var splitButton: some View {
+        Button {
+            withAnimation(.easeOut(duration: 0.2)) {
+                if isInSplit { state.endSplitView() } else { state.showInSplit(tab) }
+            }
+        } label: {
+            Image(systemName: "rectangle.split.2x1")
+                .font(.system(size: 10, weight: .semibold))
+                .frame(width: 18, height: 18)
+        }
+        .buttonStyle(ChromeButtonStyle(isActive: isInSplit))
+        .frame(width: 20, height: 20)
+        .help(isInSplit
+              ? String(localized: "Geteilte Ansicht beenden")
+              : String(localized: "Neben dem offenen Tab anzeigen"))
+        .accessibilityLabel(isInSplit
+              ? String(localized: "Geteilte Ansicht beenden")
+              : String(localized: "Neben dem offenen Tab anzeigen"))
     }
 
     private var background: Color {
